@@ -1,0 +1,24 @@
+
+@model IEnumerable<DocFlow.Domain.Document>
+
+@{
+    ViewData["Title"] = "DocFlow - Documents";
+}
+
+<h1>Documents</h1>
+
+<table class="table">
+    <thead>
+        <tr><th>Title</th><th>Description</th><th>Status</th><th>Created</th></tr>
+    </thead>
+    <tbody>
+@foreach(var d in Model) {
+    <tr>
+        <td>@d.Title</td>
+        <td>@d.Description</td>
+        <td>@d.Status</td>
+        <td>@d.CreatedAt.ToLocalTime()</td>
+    </tr>
+}
+    </tbody>
+</table>

@@ -1,0 +1,11 @@
+
+version: '3.8'
+services:
+  docflow.api:
+    build: ./src/DocFlow.Api
+    ports:
+      - "5000:80"
+  docflow.web:
+    build: ./src/DocFlow.Web
+    ports:
+      - "5001:80"

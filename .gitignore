@@ -1,0 +1,7 @@
+
+bin/
+obj/
+.vs/
+*.db
+**/secrets.json
+.env
